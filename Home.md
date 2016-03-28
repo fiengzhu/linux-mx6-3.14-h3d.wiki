@@ -2,7 +2,7 @@ Welcome to the linux-mx6-3.14-h3d wiki!
 
 ### Branch
 
-*master
+* master
 - Based on https://github.com/n-aizu/linux-linaro-stable-mx6/linux-linaro-lsk-v3.14-mx6-picam
 
 ### Compilation
